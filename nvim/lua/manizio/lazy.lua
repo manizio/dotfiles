@@ -12,6 +12,11 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({ 
+--    { "LazyVim/LazyVim" , import = "lazyvim.plugins"},
     { import = "manizio.plugins" }, 
-    { import = "manizio.plugins.lsp" }
+    { import = "manizio.plugins.lsp" },
+    }, {
+      git = {
+        timeout = 500,
+      },
 })
