@@ -18,7 +18,12 @@ return {
             "vim",
             "vimdoc",
             "query",
-            "html"
+            "html",
+            "elixir",
+            "heex",
+            "eex",
+            "markdown",
+            "markdown_inline"
         }
 
         treesitter.install(ensure_installed)
