@@ -506,9 +506,8 @@ hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "S", hl.dsp.window.move({ worksp
 
 -- Scroll through existing workspaces with mainMod + scroll
 
--- bind = $mainMod, mouse_down, workspace, e+1
-
--- bind = $mainMod, mouse_up, workspace, e-1
+-- hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
+-- hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 
@@ -567,10 +566,11 @@ hl.bind("CONTROL + backslash", hl.dsp.exec_cmd("hyprshot -m region --clipboard-o
 -- NEW 
 
 hl.window_rule({
-    name  = "suppress_event_maxim_374",
+    name  = "suppress-maximize-events",
     match = {
         class = ".*",
     },
+    suppress_event = "maximize",
     -- TODO: review rule: "suppress_event maximize"
 })
 
